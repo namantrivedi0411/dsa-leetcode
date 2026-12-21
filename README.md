@@ -19,8 +19,8 @@ This repository contains my LeetCode solutions categorized by topic.
 
 ## Stats
 
-Total Problems Solved: 290+
+Total Problems Solved: 300+
 
-Easy: 200
-Medium: 91
+Easy: 205
+Medium: 103
 Hard: 1
